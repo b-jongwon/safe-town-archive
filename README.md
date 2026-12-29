@@ -27,3 +27,12 @@
 - personal: included / snapshot — 67개
 - team: excluded / non-source or unsupported asset — 15개
 - team: included / snapshot — 73개
+
+
+## 2026-12-29 · 개발 기록 보완
+[검증 결과와 보관 범위](DESKTOP.md) · [출처](DESKTOP_SOURCES.json)
+
+
+## 데스크톱에서 확인한 내용
+
+배터리 잔량을 변경한 시나리오와 주행 상태에서 조작이 제한되는 화면을 확인했다. 테스트가 끝난 뒤 차량 상태를 원래대로 돌리는 단계까지 포함했다. 에뮬레이터 검증 기록과 실제 주행 검증은 구분한다.

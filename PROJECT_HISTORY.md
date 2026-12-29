@@ -32,3 +32,11 @@
 - 새 아카이브: [safe-town-archive](https://github.com/b-jongwon/safe-town-archive)
 - [Townmaker/Safe-Town](https://github.com/Townmaker/Safe-Town) → `team/`, 기준 커밋 `f06390d29dfeaf30dd0524d5e9d60e9bf4705452` (2026-11-15)
 - [b-jongwon/townmaker](https://github.com/b-jongwon/townmaker) → `personal/`, 기준 커밋 `7371459495e13f0378d429a64cb20002449f9a5b` (2026-11-15)
+
+
+## 2026-12-29 · 추가 확인
+## 2026-12-29 · 데스크톱 대조
+
+### 차량 상태와 시연 화면 구분
+
+개인 앱 폴더가 Townmaker의 개인 원격 기준 7371459를 가리킨다. 팀 전달본 f06390d와 역할이 달라 둘 다 남겼다. Pleos 진행 기록에는 배터리 100%→79% 변경과 D단 25km/h에서 정차 안내를 확인한 뒤 Park·0km/h와 배터리 100%로 복구한 과정이 있다. Compose 테스트는 좁은 세로·낮은 가로 화면에서 주행 진입, 팝업 닫기, 히스토리와 설정 접근을 검사한다. 지도와 보상 등 데모 기능과 SDK에서 읽은 상태를 분리했다.

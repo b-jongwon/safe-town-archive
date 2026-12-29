@@ -10,5 +10,11 @@
     "original": "https://github.com/b-jongwon/townmaker",
     "commit": "7371459495e13f0378d429a64cb20002449f9a5b",
     "commit_date": "2026-11-15"
+  },
+  {
+    "source": "desktop review",
+    "activity": "ACT-012",
+    "date": "2026-12-29",
+    "see": "DESKTOP_SOURCES.json"
   }
 ]

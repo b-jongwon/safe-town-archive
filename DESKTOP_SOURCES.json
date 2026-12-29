@@ -1,0 +1,31 @@
+{
+  "id": "ACT-012",
+  "checked": "2026-12-29",
+  "upstream": [
+    {
+      "original": "https://github.com/Townmaker/Safe-Town",
+      "folder": "team",
+      "commit": "f06390d29dfeaf30dd0524d5e9d60e9bf4705452",
+      "commit_date": "2026-11-15"
+    },
+    {
+      "original": "https://github.com/b-jongwon/townmaker",
+      "folder": "personal",
+      "commit": "7371459495e13f0378d429a64cb20002449f9a5b",
+      "commit_date": "2026-11-15"
+    },
+    {
+      "source": "desktop review",
+      "activity": "ACT-012",
+      "date": "2026-12-29",
+      "see": "DESKTOP_SOURCES.json"
+    }
+  ],
+  "files": {
+    "DESKTOP.md": "b5aab8f5def7771092d7ef9a5bc2207d12952e78432d0930869ca2db9489dfe5",
+    "PROJECT_HISTORY.md": "903176c1ca1ba64a9f0db5cdd862a0089a9f862f9a98ce7b90a2b1306c8cec3f",
+    "README.md": "a7fd0357d2c529b4659ba7a1dbdf1d883842221c1984e341dd19e657e97139c1",
+    "SOURCES.json": "8b2a45c9e317987a2b266bd548462fb8c61d8277115320ab382c7027c62d0994"
+  },
+  "base_archive": "f4a630a3884a447f9ebcb3774f081a9bb2a2f458"
+}
